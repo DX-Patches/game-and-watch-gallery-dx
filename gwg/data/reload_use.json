@@ -1,0 +1,1444 @@
+{
+"12": {
+"entries": {
+"02:43A4": {
+"moving": {},
+"settled": {
+"1": 2482
+},
+"tile": "B5"
+},
+"02:43A8": {
+"moving": {},
+"settled": {
+"1": 2482
+},
+"tile": "B4"
+},
+"02:4665": {
+"moving": {},
+"settled": {
+"1": 1933
+},
+"tile": "B5"
+},
+"02:4669": {
+"moving": {},
+"settled": {
+"1": 1933
+},
+"tile": "B4"
+},
+"02:49EE": {
+"moving": {},
+"settled": {
+"1": 928
+},
+"tile": "B7"
+},
+"02:49F2": {
+"moving": {},
+"settled": {
+"1": 928
+},
+"tile": "B6"
+},
+"02:4A07": {
+"moving": {},
+"settled": {
+"1": 811
+},
+"tile": "B7"
+},
+"02:4A0B": {
+"moving": {},
+"settled": {
+"1": 811
+},
+"tile": "B6"
+},
+"02:4A4F": {
+"moving": {},
+"settled": {
+"0": 608
+},
+"tile": "B4"
+},
+"02:4A53": {
+"moving": {},
+"settled": {
+"0": 608
+},
+"tile": "B5"
+},
+"02:4A57": {
+"moving": {},
+"settled": {
+"0": 608
+},
+"tile": "B3"
+},
+"02:4A5B": {
+"moving": {},
+"settled": {
+"0": 608
+},
+"tile": "B2"
+},
+"02:4A5F": {
+"moving": {},
+"settled": {
+"0": 608
+},
+"tile": "B1"
+},
+"02:4A63": {
+"moving": {},
+"settled": {
+"0": 608
+},
+"tile": "B0"
+},
+"02:4A68": {
+"moving": {},
+"settled": {
+"0": 240
+},
+"tile": "B9"
+},
+"02:4A6C": {
+"moving": {},
+"settled": {
+"0": 240
+},
+"tile": "B8"
+},
+"02:4A70": {
+"moving": {},
+"settled": {
+"0": 240
+},
+"tile": "B7"
+},
+"02:4A74": {
+"moving": {},
+"settled": {
+"0": 240
+},
+"tile": "B6"
+},
+"02:4A78": {
+"moving": {},
+"settled": {
+"0": 240
+},
+"tile": "B4"
+},
+"02:4A7C": {
+"moving": {},
+"settled": {
+"0": 240
+},
+"tile": "B5"
+},
+"02:4A81": {
+"moving": {},
+"settled": {
+"0": 320
+},
+"tile": "BD"
+},
+"02:4A85": {
+"moving": {},
+"settled": {
+"0": 320
+},
+"tile": "BB"
+},
+"02:4A89": {
+"moving": {},
+"settled": {
+"0": 320
+},
+"tile": "BA"
+},
+"02:4A91": {
+"moving": {},
+"settled": {
+"0": 320
+},
+"tile": "B6"
+},
+"02:4A96": {
+"moving": {
+"0": 48
+},
+"settled": {
+"0": 208
+},
+"tile": "BC"
+},
+"02:4A9A": {
+"moving": {
+"0": 48
+},
+"settled": {
+"0": 208
+},
+"tile": "BC"
+},
+"02:4A9E": {
+"moving": {
+"0": 48
+},
+"settled": {
+"0": 208
+},
+"tile": "BF"
+},
+"02:4AA2": {
+"moving": {
+"0": 48
+},
+"settled": {
+"0": 208
+},
+"tile": "BE"
+},
+"02:4AA7": {
+"moving": {
+"0": 8
+},
+"settled": {
+"0": 248
+},
+"tile": "BC"
+},
+"02:4AAB": {
+"moving": {
+"0": 8
+},
+"settled": {
+"0": 248
+},
+"tile": "BC"
+},
+"02:4AAF": {
+"moving": {
+"0": 8
+},
+"settled": {
+"0": 248
+},
+"tile": "BF"
+},
+"02:4AB3": {
+"moving": {
+"0": 8
+},
+"settled": {
+"0": 248
+},
+"tile": "BE"
+}
+},
+"tiles": {
+"B0": [
+"01010607080f090e131f3d3e253e263f",
+"000037377b5e6f7e97feaffaefbaefda"
+],
+"B1": [
+"e0e010f0f010fc7cf8f8b0e0b84804fc",
+"e6e6f93ffe9abfeffa8ebfefff9bffd3"
+],
+"B2": [
+"203f191f0c0f1f1f3f363f277f64477c",
+"ffbedbefeebf8bfd97fe787f131f1d1d"
+],
+"B3": [
+"8cfcf8f810f0f8f8fc34fcf4fecaface",
+"fe9ed73ffef277d9fbdfcc34f4fccccc"
+],
+"B4": [
+"437f677f3f3f1817101f0f0f00000000",
+"06060d0f121f161f3e3f417fa8ff80ff"
+],
+"B5": [
+"fafef4fcf8f8ccf484fc787800000000",
+"e0e030f0c8f88cfcc4fc86fe86fe47ff"
+],
+"B6": [
+"03030407090e111f131e151e3e3f243f",
+"66792f306f717f713f381d1b1d133c37"
+],
+"B7": [
+"c0c020e0fc7cf8f8b0e0887804fc8cfc",
+"01ff01ff01ff82fefcfce4e4fabefaae"
+],
+"B8": [
+"213f203f1c1f1f1f3f363f277f64477c",
+"00003e007e3c1c0838107e3c7c000000"
+],
+"B9": [
+"fcfc08f810f0f8f8fc34fcf4fecaface",
+"00000000242c1838181c243400000000"
+],
+"BA": [
+"c0c020e0fc7cfafeb9e7897f05ff8ffd",
+"577d3f3e7f7f6b5f6b7e6f5f4d7f6c7f"
+],
+"BB": [
+"213f203f3c3f372f615f615f332f1f1f",
+"ff85ffe3ff71ffb9ffd9ff63ffdffef9"
+],
+"BC": [
+"000000000000000007070f0f1f1f1f1f",
+"f0f03cfc3ce4bcf4ecfce6fef79df6de"
+],
+"BD": [
+"fff9eefa1ef2fcf4f848f878a8d87888",
+"6e6e2c3e3f0f7e1e3e365c5708080404"
+],
+"BE": [
+"3f3f1f1f233f213f1e1e000000000000",
+"0000000030301c3c1c38303010100000"
+],
+"BF": [
+"f0f010f008f888f87070000000000000",
+"00814243242c1838181c243442420081"
+]
+}
+},
+"5": {
+"entries": {
+"0B:5D7F": {
+"moving": {},
+"settled": {
+"1": 2207
+},
+"tile": "B5"
+},
+"0B:5D83": {
+"moving": {},
+"settled": {
+"1": 2388
+},
+"tile": "B4"
+},
+"0B:5D87": {
+"moving": {},
+"settled": {
+"1": 2207
+},
+"tile": "B3"
+},
+"0B:5D8B": {
+"moving": {},
+"settled": {
+"1": 2388
+},
+"tile": "B2"
+},
+"0B:5D90": {
+"moving": {},
+"settled": {
+"1": 2244
+},
+"tile": "B9"
+},
+"0B:5D94": {
+"moving": {},
+"settled": {
+"1": 2440
+},
+"tile": "B8"
+},
+"0B:5D98": {
+"moving": {},
+"settled": {
+"1": 2244
+},
+"tile": "B7"
+},
+"0B:5D9C": {
+"moving": {},
+"settled": {
+"1": 2440
+},
+"tile": "B6"
+},
+"0B:5E39": {
+"moving": {},
+"settled": {
+"1": 5130
+},
+"tile": "A5"
+},
+"0B:5E3D": {
+"moving": {},
+"settled": {
+"1": 5130
+},
+"tile": "A4"
+},
+"0B:5E41": {
+"moving": {},
+"settled": {
+"1": 5130
+},
+"tile": "A3"
+},
+"0B:5E45": {
+"moving": {},
+"settled": {
+"1": 5130
+},
+"tile": "A2"
+},
+"0B:5E49": {
+"moving": {},
+"settled": {
+"1": 5130
+},
+"tile": "A1"
+},
+"0B:5E4D": {
+"moving": {},
+"settled": {
+"1": 5130
+},
+"tile": "A0"
+},
+"0B:5E52": {
+"moving": {},
+"settled": {
+"1": 5130
+},
+"tile": "AB"
+},
+"0B:5E56": {
+"moving": {},
+"settled": {
+"1": 5130
+},
+"tile": "AA"
+},
+"0B:5E5A": {
+"moving": {},
+"settled": {
+"1": 5130
+},
+"tile": "A7"
+},
+"0B:5E5E": {
+"moving": {},
+"settled": {
+"1": 5130
+},
+"tile": "A9"
+},
+"0B:5E62": {
+"moving": {},
+"settled": {
+"1": 5130
+},
+"tile": "A8"
+},
+"0B:5E66": {
+"moving": {},
+"settled": {
+"1": 5130
+},
+"tile": "A6"
+},
+"0B:5EF2": {
+"moving": {},
+"settled": {
+"1": 816
+},
+"tile": "BF"
+},
+"0B:5EF6": {
+"moving": {},
+"settled": {
+"1": 867
+},
+"tile": "BE"
+},
+"0B:5EFA": {
+"moving": {},
+"settled": {
+"1": 816
+},
+"tile": "BD"
+},
+"0B:5EFE": {
+"moving": {},
+"settled": {
+"1": 867
+},
+"tile": "BC"
+},
+"0B:5F03": {
+"moving": {},
+"settled": {
+"1": 918
+},
+"tile": "C1"
+},
+"0B:5F07": {
+"moving": {},
+"settled": {
+"1": 745
+},
+"tile": "C3"
+},
+"0B:5F0B": {
+"moving": {},
+"settled": {
+"1": 819
+},
+"tile": "C2"
+},
+"0B:5F0F": {
+"moving": {},
+"settled": {
+"1": 745
+},
+"tile": "C5"
+},
+"0B:5F13": {
+"moving": {},
+"settled": {
+"1": 819
+},
+"tile": "C4"
+},
+"0B:5F4B": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "CB"
+},
+"0B:5F4F": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "CA"
+},
+"0B:5F53": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C9"
+},
+"0B:5F57": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C8"
+},
+"0B:5F5B": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C7"
+},
+"0B:5F5F": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C6"
+},
+"0B:5F64": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C9"
+},
+"0B:5F68": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C8"
+},
+"0B:5F6C": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C7"
+},
+"0B:5F70": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C6"
+},
+"0B:5F74": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "CB"
+},
+"0B:5F78": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "CA"
+},
+"0B:5F7D": {
+"moving": {},
+"settled": {
+"1": 112
+},
+"tile": "CB"
+},
+"0B:5F81": {
+"moving": {},
+"settled": {
+"1": 85
+},
+"tile": "CA"
+},
+"0B:5F85": {
+"moving": {},
+"settled": {
+"1": 112
+},
+"tile": "C9"
+},
+"0B:5F89": {
+"moving": {},
+"settled": {
+"1": 92
+},
+"tile": "C8"
+},
+"0B:5F8D": {
+"moving": {},
+"settled": {
+"1": 112
+},
+"tile": "C7"
+},
+"0B:5F91": {
+"moving": {},
+"settled": {
+"1": 92
+},
+"tile": "C6"
+},
+"0B:5F96": {
+"moving": {},
+"settled": {
+"1": 128
+},
+"tile": "C9"
+},
+"0B:5F9A": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C8"
+},
+"0B:5F9E": {
+"moving": {},
+"settled": {
+"1": 128
+},
+"tile": "C7"
+},
+"0B:5FA2": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C6"
+},
+"0B:5FA6": {
+"moving": {},
+"settled": {
+"1": 128
+},
+"tile": "CB"
+},
+"0B:5FAA": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "CA"
+},
+"0B:5FAF": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "CB"
+},
+"0B:5FB3": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "CA"
+},
+"0B:5FB7": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C9"
+},
+"0B:5FBB": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C8"
+},
+"0B:5FBF": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C7"
+},
+"0B:5FC3": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C6"
+},
+"0B:6003": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C9"
+},
+"0B:6007": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C8"
+},
+"0B:600B": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C7"
+},
+"0B:600F": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "C6"
+},
+"0B:6013": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "CB"
+},
+"0B:6017": {
+"moving": {},
+"settled": {
+"1": 102
+},
+"tile": "CA"
+},
+"0B:601C": {
+"moving": {
+"0": 45
+},
+"settled": {
+"0": 2996
+},
+"tile": "A7"
+},
+"0B:6020": {
+"moving": {
+"0": 45
+},
+"settled": {
+"0": 2996
+},
+"tile": "A6"
+},
+"0B:6024": {
+"moving": {
+"0": 45
+},
+"settled": {
+"0": 2996
+},
+"tile": "A5"
+},
+"0B:6028": {
+"moving": {
+"0": 45
+},
+"settled": {
+"0": 2996
+},
+"tile": "AB"
+},
+"0B:602C": {
+"moving": {
+"0": 45
+},
+"settled": {
+"0": 2996
+},
+"tile": "AA"
+},
+"0B:6030": {
+"moving": {
+"0": 45
+},
+"settled": {
+"0": 2996
+},
+"tile": "A9"
+},
+"0B:6034": {
+"moving": {
+"0": 45
+},
+"settled": {
+"0": 2996
+},
+"tile": "A8"
+},
+"0B:6038": {
+"moving": {
+"0": 45
+},
+"settled": {
+"0": 2996
+},
+"tile": "A4"
+},
+"0B:603C": {
+"moving": {
+"0": 45
+},
+"settled": {
+"0": 2996
+},
+"tile": "A3"
+},
+"0B:6040": {
+"moving": {
+"0": 45
+},
+"settled": {
+"0": 2996
+},
+"tile": "A2"
+},
+"0B:6044": {
+"moving": {
+"0": 40,
+"1": 5
+},
+"settled": {
+"0": 2996
+},
+"tile": "A1"
+},
+"0B:6048": {
+"moving": {
+"0": 40,
+"1": 5
+},
+"settled": {
+"0": 2996
+},
+"tile": "A0"
+},
+"0B:604D": {
+"moving": {
+"0": 70
+},
+"settled": {
+"0": 2861
+},
+"tile": "B8"
+},
+"0B:6051": {
+"moving": {
+"0": 70
+},
+"settled": {
+"0": 2861
+},
+"tile": "B7"
+},
+"0B:6055": {
+"moving": {
+"0": 70
+},
+"settled": {
+"0": 2861
+},
+"tile": "BC"
+},
+"0B:6059": {
+"moving": {
+"0": 70
+},
+"settled": {
+"0": 2861
+},
+"tile": "BB"
+},
+"0B:605D": {
+"moving": {
+"0": 70
+},
+"settled": {
+"0": 2861
+},
+"tile": "C5"
+},
+"0B:6061": {
+"moving": {
+"0": 70
+},
+"settled": {
+"0": 2861
+},
+"tile": "BA"
+},
+"0B:6065": {
+"moving": {
+"0": 70
+},
+"settled": {
+"0": 2861
+},
+"tile": "B9"
+},
+"0B:6069": {
+"moving": {
+"0": 70
+},
+"settled": {
+"0": 2861
+},
+"tile": "B6"
+},
+"0B:606D": {
+"moving": {
+"0": 70
+},
+"settled": {
+"0": 2861
+},
+"tile": "B5"
+},
+"0B:6071": {
+"moving": {
+"0": 70
+},
+"settled": {
+"0": 2861
+},
+"tile": "B4"
+},
+"0B:6075": {
+"moving": {
+"0": 70
+},
+"settled": {
+"0": 2861
+},
+"tile": "B3"
+},
+"0B:6079": {
+"moving": {
+"0": 70
+},
+"settled": {
+"0": 2861
+},
+"tile": "B2"
+},
+"0B:607D": {
+"moving": {
+"0": 70
+},
+"settled": {
+"0": 2861
+},
+"tile": "B1"
+},
+"0B:6081": {
+"moving": {
+"0": 70
+},
+"settled": {
+"0": 2861
+},
+"tile": "B0"
+},
+"0B:6086": {
+"moving": {
+"0": 173
+},
+"settled": {
+"0": 3822
+},
+"tile": "CB"
+},
+"0B:608A": {
+"moving": {
+"0": 173
+},
+"settled": {
+"0": 3822
+},
+"tile": "CA"
+},
+"0B:608E": {
+"moving": {
+"0": 173
+},
+"settled": {
+"0": 3822
+},
+"tile": "C9"
+},
+"0B:6092": {
+"moving": {
+"0": 173
+},
+"settled": {
+"0": 3822
+},
+"tile": "C8"
+},
+"0B:6096": {
+"moving": {
+"0": 173
+},
+"settled": {
+"0": 3822
+},
+"tile": "C7"
+},
+"0B:609A": {
+"moving": {
+"0": 173
+},
+"settled": {
+"0": 3822
+},
+"tile": "C6"
+},
+"0B:609E": {
+"moving": {
+"0": 173
+},
+"settled": {
+"0": 3822
+},
+"tile": "C3"
+},
+"0B:60A2": {
+"moving": {
+"0": 173
+},
+"settled": {
+"0": 3822
+},
+"tile": "C2"
+},
+"0B:60AE": {
+"moving": {
+"0": 173
+},
+"settled": {
+"0": 3822
+},
+"tile": "C1"
+},
+"0B:60B2": {
+"moving": {
+"0": 173
+},
+"settled": {
+"0": 3822
+},
+"tile": "C0"
+},
+"0B:60BF": {
+"moving": {
+"0": 151
+},
+"settled": {
+"0": 4020
+},
+"tile": "AF"
+},
+"0B:60C3": {
+"moving": {
+"0": 151
+},
+"settled": {
+"0": 4020
+},
+"tile": "AE"
+},
+"0B:60CF": {
+"moving": {
+"0": 151
+},
+"settled": {
+"0": 4020
+},
+"tile": "CF"
+},
+"0B:60D3": {
+"moving": {
+"0": 151
+},
+"settled": {
+"0": 4020
+},
+"tile": "CE"
+},
+"0B:60D7": {
+"moving": {
+"0": 151
+},
+"settled": {
+"0": 4020
+},
+"tile": "BF"
+},
+"0B:60DB": {
+"moving": {
+"0": 151
+},
+"settled": {
+"0": 4020
+},
+"tile": "BE"
+},
+"0B:60DF": {
+"moving": {
+"0": 151
+},
+"settled": {
+"0": 4020
+},
+"tile": "CD"
+},
+"0B:60E3": {
+"moving": {
+"0": 151
+},
+"settled": {
+"0": 4020
+},
+"tile": "CC"
+},
+"0B:6131": {
+"moving": {
+"0": 269
+},
+"settled": {
+"0": 3084
+},
+"tile": "AD"
+},
+"0B:6135": {
+"moving": {
+"0": 269
+},
+"settled": {
+"0": 3084
+},
+"tile": "C5"
+},
+"0B:62A0": {
+"moving": {
+"1": 10
+},
+"settled": {
+"1": 422
+},
+"tile": "B1"
+},
+"0B:62A4": {
+"moving": {
+"1": 2
+},
+"settled": {
+"1": 388
+},
+"tile": "C0"
+},
+"0B:62A8": {
+"moving": {
+"1": 2
+},
+"settled": {
+"1": 388
+},
+"tile": "B0"
+},
+"0B:62B1": {
+"moving": {
+"1": 4
+},
+"settled": {
+"1": 428
+},
+"tile": "AF"
+},
+"0B:62B5": {
+"moving": {
+"1": 4
+},
+"settled": {
+"1": 422
+},
+"tile": "AE"
+},
+"0B:62B9": {
+"moving": {
+"1": 4
+},
+"settled": {
+"1": 428
+},
+"tile": "AD"
+},
+"0B:62BD": {
+"moving": {
+"1": 4
+},
+"settled": {
+"1": 422
+},
+"tile": "AC"
+}
+},
+"tiles": {
+"A0": [
+"00003c3c6f775f634f744f7e587f5d7f",
+"00001e1e213f3c23fef97f7f1e215e6b"
+],
+"A1": [
+"00008080a0a0107010f02feff1ffa3ff",
+"00000000808040c040c02cecf2fe92fe"
+],
+"A2": [
+"203f627f5f7f3f3f0705030303030303",
+"81ffc6ff7f7f7c7f273c3f3f0f0f0304"
+],
+"A3": [
+"21ff21fff3dffe0eee1e9cfcfcfcffff",
+"92fe3cfce4fc24fc947cdc3cf2fef23e"
+],
+"A4": [
+"ffffffff7f7f3f3f4e7e437d213f1e1e",
+"0b0d101f181f0f0f0407060702030101"
+],
+"A5": [
+"5858f4ecc4fc88f890f0606000000000",
+"d27e1efec9ffd9ff39ff3eee7cc4b8b8"
+],
+"A6": [
+"000000000000000000000000fafac47f",
+"1e1e213f3c23fef97f7f1e215e6b81ff"
+],
+"A7": [
+"0000000000008080cecefbf77d6379d7",
+"0000808040c040c020e0fcfc92fe92fe"
+],
+"A8": [
+"e2ff427f437f273d1f180b0c05060303",
+"c6ff7f7f787f2f383f3e1f1f0708171a"
+],
+"A9": [
+"799f0dffbdffb2fee37ffd3ffe3efefe",
+"12fefcfc64fc24fca47c9cfcf27eb2fe"
+],
+"AA": [
+"1f130f0f0f0f3f3f6f5f467e223e1c1c",
+"203f313f1f1f080f0c0f040703030000"
+],
+"AB": [
+"f0f0c8f8c4fce2fef6faecec00000000",
+"32fe9efeb9ff79ff79cffe8e70700000"
+],
+"AC": [
+"80804040202010100808040402020101",
+"101f191f0f0f1b1f1f1f0b0c1f1f1b1f"
+],
+"AD": [
+"77f97fffdfdf3f3f3f3f615f417f3e3e",
+"90f020e0c0c020e0a0e0c0c0c0c0c0c0"
+],
+"AE": [
+"0f0c0f0f0f0f1f1f312f213f1e1e0000",
+"000000000f0f171f3e373f303f2f3d37"
+],
+"AF": [
+"f8f8f8f8f0f0f8f8e4fcc4bc8cfc7878",
+"0000000080c0e060e030f070f070f0b0"
+],
+"B0": [
+"000000007979dfefbec69ee99efdb1ff",
+"000000001f1f2f3e7d6e7f607f5e7b6f"
+],
+"B1": [
+"000000000000404020e03efe63ffc7fe",
+"000000000686cdcdc262e0e0ececea6a"
+],
+"B2": [
+"bbff407fc4ffbfff7f7f0f0f07050707",
+"303039291b1a07077777e7a447440302"
+],
+"B3": [
+"43ff42fe66fefcdcf40cfc0c9fffffff",
+"f8f8fcf4fe76fe06fe3aee7ec9ffddff"
+],
+"B4": [
+"00000000000000000000c0c0a06020e0",
+"01010000010101010000000000000000"
+],
+"B5": [
+"ffffffff7f7f1f1f3f3f213e203f1f1f",
+"eefecefefc64fcecf8f8f8f830300000"
+],
+"B6": [
+"c8f888f890f060600000808080800000",
+"00000000010103020707070707040704"
+],
+"B7": [
+"000000000000010101010101e4e498ff",
+"0000f8f8fcf4fe76fe06fe3aee7ec9ff"
+],
+"B8": [
+"00000000000000009c9cfee6fac6f2ae",
+"03020101000001010101010101010000"
+],
+"B9": [
+"c4ff84ff87ff4f793f301f180d0e0303",
+"ddffeefeccfcfe06fecefcfc80800000"
+],
+"BA": [
+"f23e1afe7afe64fcc6fefa7efc7cfefe",
+"010103037774f796fb8a705008080000"
+],
+"BB": [
+"3f273f3f3f3f7f7f7f7fcebe82fe7c7c",
+"8080c040e626ef29cf818f8992920000"
+],
+"BC": [
+"98f884fcc4fcf4ecd8d8000000000000",
+"010107070e0f121f101f101f0c0f0c0f"
+],
+"BD": [
+"80804040202010100808040402020101",
+"f8f824fcde76eb3f01ff01ff7efe82fe"
+],
+"BE": [
+"6c7f213f263f1f181e11181f0f0f0f0c",
+"1e1b3f3d7f7c4f785c7f667f213f1e1e"
+],
+"BF": [
+"c7ffc3ffe33fe53f1efefcf4f898f0f0",
+"04fcfcfcfcecfc04ee1e19ffe1ff3e3e"
+],
+"C0": [
+"07070b0c171f1f1f1e1b2e39243f171f",
+"213f3a3f1f1f111f3b3f7e593f2f1818"
+],
+"C1": [
+"c0c0a060d0f0f0f0f8b8e8384fffd1ff",
+"24241e1e0a0a010100000f0f04041e1e"
+],
+"C2": [
+"0f0f0f0f0f0f0f0f1f1f312f213f1e1e",
+"07071c1f3b3d4b7c407f417f333f737f"
+],
+"C3": [
+"f0f0f0f0f0f0f8f8ccf484fc78780000",
+"e0e090f078d8a4fc04fcf4fcf8f8e8f8"
+],
+"C4": [
+"00000000000000000000e0e0dc1cc303",
+"e8ffffffcfffc7fcc7fc787f4f7f3b3b"
+],
+"C5": [
+"00003c3c78483030020206060e0a0404",
+"10f0f8f8e4bcc47cc47c78f880800000"
+],
+"C6": [
+"000000000303040707041f1effffcb7a",
+"02020f0f1717252530301f1f00000000"
+],
+"C7": [
+"00000000c0c060e020e09070ccfc7cfc",
+"0000bcbc06060a0a1c1ce8e800000000"
+],
+"C8": [
+"e7fc427f437f477d3f383f301b1c0f0f",
+"0303050607050f0d181f16191f101f11"
+],
+"C9": [
+"26fe66fe84fc9cfcf878f03070f0f8f8",
+"4040e0a0e060f07088f814fc04fc04fc"
+],
+"CA": [
+"0f0c0f0f0f0f1f1f312f213f1f1f0000",
+"2f2b7f5c7d575c7f343f3b3f1f1f0e0e"
+],
+"CB": [
+"f8f8f8f8f8f8f0f0f0f0887808f8f0f0",
+"08f8f0f0e838f898f090f070e8f8f8f8"
+],
+"CC": [
+"1e1e3d23fef97e7f1f359fe186ff7e7f",
+"80804040202010100808040402020101"
+],
+"CD": [
+"000000008080c0c0e0e020e03fff23fe",
+"80804040202010100808040402020101"
+],
+"CE": [
+"0f0f1f1f1f1f1f1f3e3e625e427e3c3c",
+"80804040202010100808040402020101"
+],
+"CF": [
+"f0f0f0f0f0f0f8f8ccf484fc78780000",
+"80804040202010100808040402020101"
+]
+}
+}
+}
